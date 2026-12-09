@@ -1,0 +1,11 @@
+{
+  "name": "Saldray",
+  "pt_gender": "m",
+  "store_name": {"pt-PT": "Saldray: Orçamento e Poupança", "en": "Saldray: Budget & Savings"},
+  "domain": "saldray.demiocraft.pt",
+  "base_url": "https://saldray.demiocraft.pt",
+  "email": "hello@example.com",
+  "controller": "Ivan Shvets",
+  "country": {"pt-PT": "Portugal", "en": "Portugal"},
+  "year": 2026
+}

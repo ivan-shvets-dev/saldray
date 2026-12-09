@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saldray.demiocraft.pt/sitemap.xml

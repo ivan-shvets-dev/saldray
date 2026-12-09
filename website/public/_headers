@@ -1,0 +1,29 @@
+# Response headers for Cloudflare Pages and Netlify (the same syntax on both). tools/serve.py
+# applies them locally too. The site has no JavaScript, makes no requests to other hosts and
+# sets no cookies; this CSP holds it to that. "no-transform" asks the host not to rewrite the
+# pages (Cloudflare's email obfuscation and analytics injection would add scripts the CSP
+# blocks); hosts join it with the Cache-Control values of /img/* and /assets/*.
+
+/*
+  Content-Security-Policy: default-src 'none'; img-src 'self'; media-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Referrer-Policy: no-referrer
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+  Cache-Control: no-transform
+  Strict-Transport-Security: max-age=31536000
+
+/img/*
+  Cache-Control: public, max-age=86400
+
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/video/*
+  Cache-Control: public, max-age=86400
+
+# The same site on the Pages address stays out of search engines (preview
+# deployments already get noindex from Cloudflare). Local paths never match it.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

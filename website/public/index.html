@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saldray: sabe sempre quanto te resta</title>
+<meta name="description" content="Saldray mostra quanto podes gastar até ao fim do mês, dia a dia. Registas os gastos a falar ou com o QR code da fatura, e os teus dados ficam no teu iPhone e no teu iCloud.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://saldray.demiocraft.pt/">
+<link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/">
+<link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/en/">
+<link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Saldray">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://saldray.demiocraft.pt/">
+<meta property="og:title" content="Saldray: sabe sempre quanto te resta">
+<meta property="og:description" content="Saldray mostra quanto podes gastar até ao fim do mês, dia a dia. Registas os gastos a falar ou com o QR code da fatura, e os teus dados ficam no teu iPhone e no teu iCloud.">
+<meta property="og:image" content="https://saldray.demiocraft.pt/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O símbolo do Saldray e o ecrã Início («Olá, Anna»), com o mês de demonstração da app: restam 286,00 € até 30 de novembro, 23,83 € por dia e, ao ritmo atual, cerca de 60 € de folga no fim do mês.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Saldray: sabe sempre quanto te resta">
+<meta name="twitter:description" content="Quanto podes gastar até ao fim do mês, dia a dia. Os teus dados ficam no teu iPhone e no teu iCloud.">
+<meta name="twitter:image" content="https://saldray.demiocraft.pt/og.png">
+<meta name="twitter:image:alt" content="O símbolo do Saldray e o ecrã Início («Olá, Anna»), com o mês de demonstração da app: restam 286,00 € até 30 de novembro, 23,83 € por dia e, ao ritmo atual, cerca de 60 € de folga no fim do mês.">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="grouped-end">
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28"><span>Saldray</span></a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li class="nav__wide"><a href="/#funcionalidades">Funcionalidades</a></li>
+        <li><a href="/privacidade">Privacidade</a></li>
+        <li><a href="/suporte">Suporte</a></li>
+        <li><a class="lang" href="/en/" lang="en" hreflang="en" aria-label="EN, English">EN</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<input class="calma" type="checkbox" id="calma">
+<label class="calma-btn" for="calma"><svg class="i calma-btn__pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6v12M15 6v12"/></svg><svg class="i calma-btn__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg><span class="calma-btn__name">Pausar as animações</span></label>
+
+<main>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__glow" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="hero__intro">
+      <img class="hero__icon" src="/favicon.svg" alt="" width="88" height="88">
+      <p class="pill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>Em breve na App&nbsp;Store</p>
+      <h1 id="hero-title"><span class="line">Sabe sempre</span> <span class="line">quanto te resta.</span></h1>
+      <p class="hero__lead">Saldray mostra quanto podes gastar até ao fim do mês, dia a dia. Registas os gastos a falar ou com uma fotografia, e os teus dados ficam no teu iPhone e no teu iCloud.</p>
+      <p class="hero__actions">
+        <a class="button" href="#filme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Ver o filme <span class="button__aside">51&nbsp;s</span></a>
+        <a class="button button--soft" href="#como-funciona">Como funciona</a>
+      </p>
+      <p class="hero__note">Para iPhone, com iOS&nbsp;27 ou mais recente. Exemplo com o mês de demonstração da app.</p>
+    </div>
+    <div class="stage">
+      <div class="phone phone--main">
+        <img src="/img/screens/pt/home.webp" width="720" height="1565" fetchpriority="high" alt="Ecrã Início do Saldray, com «Olá, Anna»: restam 286,00&nbsp;€ até 30 de novembro, 23,83&nbsp;€ por dia e o anel do mês com 12 dias. Por baixo, a previsão: ao ritmo atual, chegas ao fim do mês com cerca de 60&nbsp;€ de folga.">
+        <video class="phone__video" poster="/video/voz-pt.webp" width="720" height="1566" autoplay muted loop playsinline aria-hidden="true"><source src="/video/voz-pt.mp4" type="video/mp4" media="(prefers-reduced-motion: no-preference)"></video>
+      </div>
+      <div class="phone phone--side phone--left">
+        <img src="/img/screens/pt/voice.webp" width="720" height="1565" alt="">
+      </div>
+      <div class="phone phone--side phone--right">
+        <img src="/img/screens/pt/analysis.webp" width="720" height="1565" alt="">
+      </div>
+      <p class="chip chip--say" aria-hidden="true"><span class="wave"><span></span><span></span><span></span><span></span><span></span></span>«Hoje gastei 42 euros no Continente…»</p>
+      <p class="chip chip--today" aria-hidden="true"><span class="chip__label">Hoje podes gastar</span><span class="chip__num"><span class="count count--dec count-2383">23,83</span>&nbsp;<span class="unit">€</span></span></p>
+      <p class="chip chip--qr" aria-hidden="true"><span class="chip__icon"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.5"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.5"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.5"/><path d="M14 14h2.5v2.5H14zM20.5 14v.01M14 20.5h.01M17.5 20.5h3v-3"/></svg></span>Fatura lida <b>0,80&nbsp;€</b></p>
+      <p class="chip chip--pace" aria-hidden="true"><span class="chip__dot"></span>Estás abaixo do ritmo</p>
+    </div>
+  </section>
+
+  <section class="band band--grouped say" aria-labelledby="say-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Diz como dizes</p>
+        <h2 class="h2" id="say-title">Fala como sempre falaste.</h2>
+        <p class="section-head__text">Diz o que gastaste ou recebeste, com as tuas palavras, em português ou em inglês. A voz é transcrita no próprio iPhone, e tu confirmas antes de registar.</p>
+      </header>
+    </div>
+    <div class="marquee">
+      <div class="marquee__row">
+        <div class="marquee__track">
+          <ul class="marquee__list" aria-label="Exemplos de frases">
+            <li class="say-pill">«Gastei 12 euros no almoço e 30 no supermercado» <b>2 movimentos</b></li>
+            <li class="say-pill">«Café, 0,80» <b>−0,80&nbsp;€</b></li>
+            <li class="say-pill">«Recebi 120 do freelance» <b class="in">+120,00&nbsp;€</b></li>
+            <li class="say-pill">«Gasolina, 50 euros» <b>−50,00&nbsp;€</b></li>
+            <li class="say-pill">«Paguei 15 do jantar com a Rita» <b>−15,00&nbsp;€</b></li>
+            <li class="say-pill">«Farmácia, 8,40» <b>−8,40&nbsp;€</b></li>
+          </ul>
+          <ul class="marquee__list" aria-hidden="true">
+            <li class="say-pill">«Gastei 12 euros no almoço e 30 no supermercado» <b>2 movimentos</b></li>
+            <li class="say-pill">«Café, 0,80» <b>−0,80&nbsp;€</b></li>
+            <li class="say-pill">«Recebi 120 do freelance» <b class="in">+120,00&nbsp;€</b></li>
+            <li class="say-pill">«Gasolina, 50 euros» <b>−50,00&nbsp;€</b></li>
+            <li class="say-pill">«Paguei 15 do jantar com a Rita» <b>−15,00&nbsp;€</b></li>
+            <li class="say-pill">«Farmácia, 8,40» <b>−8,40&nbsp;€</b></li>
+          </ul>
+        </div>
+      </div>
+      <div class="marquee__row marquee__row--rev">
+        <div class="marquee__track">
+          <ul class="marquee__list" aria-label="Mais exemplos">
+            <li class="say-pill">«Presente de anos da mãe, 35» <b>−35,00&nbsp;€</b></li>
+            <li class="say-pill">«Ginásio, 29,90» <b>−29,90&nbsp;€</b></li>
+            <li class="say-pill">«Recebi o ordenado, 1600» <b class="in">+1600,00&nbsp;€</b></li>
+            <li class="say-pill">«Táxi para casa, 9 euros» <b>−9,00&nbsp;€</b></li>
+            <li class="say-pill">«Cinema, 7,50» <b>−7,50&nbsp;€</b></li>
+            <li class="say-pill">«Mercearia, 18,64» <b>−18,64&nbsp;€</b></li>
+          </ul>
+          <ul class="marquee__list" aria-hidden="true">
+            <li class="say-pill">«Presente de anos da mãe, 35» <b>−35,00&nbsp;€</b></li>
+            <li class="say-pill">«Ginásio, 29,90» <b>−29,90&nbsp;€</b></li>
+            <li class="say-pill">«Recebi o ordenado, 1600» <b class="in">+1600,00&nbsp;€</b></li>
+            <li class="say-pill">«Táxi para casa, 9 euros» <b>−9,00&nbsp;€</b></li>
+            <li class="say-pill">«Cinema, 7,50» <b>−7,50&nbsp;€</b></li>
+            <li class="say-pill">«Mercearia, 18,64» <b>−18,64&nbsp;€</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band how" id="como-funciona" aria-labelledby="how-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Como funciona</p>
+        <h2 class="h2" id="how-title">Três passos, e sabes onde estás.</h2>
+      </header>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num" aria-hidden="true">1</span>
+          <h3 class="step__title">Diz quanto recebes e quando.</h3>
+          <p class="step__text">O ordenado, a bolsa ou a pensão. O teu mês começa no dia 1, no dia do ordenado ou no último dia útil.</p>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">2</span>
+          <h3 class="step__title">Regista o que gastas.</h3>
+          <p class="step__text">A falar, com o QR&nbsp;code da fatura, com Apple&nbsp;Pay ou à mão. Saldray sugere a categoria.</p>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">3</span>
+          <h3 class="step__title">Vê quanto podes gastar hoje.</h3>
+          <p class="step__text">O número muda a cada registo, e o anel diz-te se vais abaixo ou acima do ritmo.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band band--grouped" aria-labelledby="month-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">O anel do mês</p>
+        <h2 class="h2" id="month-title">Um número para cada dia.</h2>
+        <p class="section-head__text">Saldray junta o que entrou e o que já gastaste, separa o que queres poupar e divide o resto pelos dias que faltam. O anel mostra os dias que já passaram e o dinheiro que já gastaste: vês num relance se vais bem.</p>
+      </header>
+      <div class="month-grid">
+        <figure class="card ring-card">
+          <div class="ring">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <circle class="ring__track" cx="100" cy="100" r="92" stroke-width="5"/>
+              <circle class="ring__days" cx="100" cy="100" r="92" stroke-width="5" stroke-dasharray="346.8 578.1" transform="rotate(-90 100 100)"/>
+              <circle class="ring__today" cx="45.9" cy="174.4" r="6"/>
+              <circle class="ring__track" cx="100" cy="100" r="66" stroke-width="22"/>
+              <circle class="ring__money" cx="100" cy="100" r="66" stroke-width="22" stroke-dasharray="225.2 414.7" transform="rotate(-90 100 100)"/>
+            </svg>
+            <p class="ring__label"><span class="ring__num"><span class="count count-12">12</span></span> <span class="ring__unit">dias</span></p>
+          </div>
+          <figcaption>Por fora, os dias que já passaram; por&nbsp;dentro, o dinheiro que já gastaste.</figcaption>
+        </figure>
+        <ul class="figures">
+          <li class="card figure">
+            <p class="figure__num"><span class="count count--dec count-28600">286,00</span>&nbsp;<span class="unit">€</span></p>
+            <p class="figure__label">restam até 30 de novembro</p>
+          </li>
+          <li class="card figure">
+            <p class="figure__num figure__num--accent"><span class="count count--dec count-2383">23,83</span>&nbsp;<span class="unit">€</span></p>
+            <p class="figure__label">podes gastar por dia, nos 12 dias que faltam</p>
+          </li>
+          <li class="card figure">
+            <p class="figure__num"><span class="count count-54">54</span><span class="unit">%</span> <span class="figure__aside">do orçamento</span></p>
+            <p class="figure__label">já gasto, e vais no dia 19 de 30: estás abaixo do ritmo</p>
+            <span class="pace" aria-hidden="true"><span class="pace__bar"></span><span class="pace__mark"></span></span>
+          </li>
+        </ul>
+      </div>
+      <p class="caption">Exemplo com o mês de demonstração da app.</p>
+    </div>
+  </section>
+
+  <section class="band band--grouped band--continued" id="funcionalidades" aria-labelledby="features-title">
+    <div class="container">
+      <header class="section-head">
+        <h2 class="h2" id="features-title">Registas em segundos.</h2>
+        <p class="section-head__text">Fala, fotografa ou paga com Apple&nbsp;Pay. Saldray&nbsp;<span class="nowrap">mostra-te</span> o que percebeu e tu confirmas.</p>
+      </header>
+      <ul class="bento">
+
+        <li class="tile tile--voice">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span>
+            <h3 class="tile__title">Fala, e fica registado.</h3>
+            <p class="tile__text">Diz vários gastos numa frase. A app separa os movimentos, sugere a categoria e <span class="nowrap">mostra-tos</span> para confirmares.</p>
+            <blockquote class="quote">
+              <span class="wave wave--quote" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></span>
+              <p>«Hoje gastei 42 euros no Continente, paguei 15 do jantar com a Rita e recebi 120 do freelance.»</p>
+            </blockquote>
+          </div>
+          <div class="shot">
+            <div class="phone">
+              <img src="/img/screens/pt/voice.webp" width="720" height="1565" loading="lazy" alt="Registo por voz, «Percebi 3 movimentos»: Continente −42,00&nbsp;€, Jantar com a Rita −15,00&nbsp;€ e Freelance +120,00&nbsp;€, com o saldo de +63,00&nbsp;€ e o botão Registar 3 movimentos.">
+            </div>
+          </div>
+        </li>
+
+        <li class="tile tile--qr">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.5"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.5"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.5"/><path d="M14 14h2.5v2.5H14zM20.5 14v.01M14 20.5h.01M17.5 20.5h3v-3"/></svg></span>
+            <h3 class="tile__title">Lê o QR&nbsp;code das faturas.</h3>
+            <p class="tile__text">Saldray lê o QR&nbsp;code das faturas portuguesas: total, IVA por taxa e NIF do comerciante, com os valores exatos. Sem QR&nbsp;code, lê o talão e confere os totais. Também abre faturas em PDF que partilhes de outras apps.</p>
+          </div>
+          <div class="shot">
+            <div class="phone">
+              <img src="/img/screens/pt/scan.webp" width="720" height="1565" loading="lazy" alt="Despesa lida do QR&nbsp;code de uma fatura da Pastelaria Aurora: 0,80&nbsp;€, com o NIF do comerciante e a data.">
+              <span class="scan" aria-hidden="true"></span>
+            </div>
+          </div>
+        </li>
+
+        <li class="tile tile--pay">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h3"/></svg></span>
+            <h3 class="tile__title">Pagaste com Apple&nbsp;Pay? Fica registado.</h3>
+            <p class="tile__text">Com uma automação da app Atalhos, cada pagamento com Apple Pay chega ao Saldray por confirmar, sem abrires a app. Nas Definições, tens o passo a passo. O que chega depende do cartão e do banco.</p>
+          </div>
+          <div class="shot">
+            <div class="phone">
+              <img src="/img/screens/pt/transactions.webp" width="720" height="1565" loading="lazy" alt="Ecrã Movimentos com um pagamento Apple Pay de −10,35&nbsp;€ na Bolt, por confirmar.">
+            </div>
+          </div>
+        </li>
+
+        <li class="tile tile--chart">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V5M19 20v-10M3 20.5h18"/></svg></span>
+            <h3 class="tile__title">Para onde vai o dinheiro.</h3>
+            <p class="tile__text">Entradas, saídas e taxa de poupança, cada categoria face ao seu orçamento, o ritmo do mês e a comparação com o mês anterior.</p>
+          </div>
+          <div class="shot">
+            <div class="phone">
+              <img src="/img/screens/pt/analysis.webp" width="720" height="1565" loading="lazy" alt="Análise de novembro: entradas 1600,00&nbsp;€, saídas 1164,00&nbsp;€, poupança 150,00&nbsp;€ e taxa de poupança de 9,4%.">
+            </div>
+          </div>
+        </li>
+
+        <li class="tile tile--goals">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span>
+            <h3 class="tile__title">Objetivos com plano.</h3>
+            <p class="tile__text">Diz quanto queres juntar e até quando. Saldray mostra quanto pôr de lado por mês e quando lá chegas e, com os teus números, sugere onde cortar. Nada muda sem aplicares o plano.</p>
+          </div>
+          <div class="shot">
+            <div class="phone">
+              <img src="/img/screens/pt/goals.webp" width="720" height="1565" loading="lazy" alt="Ecrã Poupanças com o plano «Quero juntar 2000&nbsp;€ até ao verão»: precisas de 285,72&nbsp;€ por mês, de dezembro a junho, e a primeira mudança proposta, um limite de 80&nbsp;€ por mês na restauração, junta mais 34&nbsp;€ por mês.">
+            </div>
+          </div>
+        </li>
+
+        <li class="tile tile--siri">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h1.5M7 8.5v7M11 5v14M15 8v8M19 10.5v3"/></svg></span>
+            <h3 class="tile__title">Pergunta à Siri.</h3>
+            <p class="tile__text">Diz à Siri «Quanto posso gastar hoje no Saldray?», ou usa a app Atalhos. A resposta chega sem abrires a app, e também podes registar uma despesa assim.</p>
+          </div>
+          <div class="snippet">
+            <p class="snippet__head"><img src="/favicon.svg" alt="" width="22" height="22">Saldray</p>
+            <p class="snippet__text">Hoje podes gastar até 23,83&nbsp;€. <span class="nowrap">Restam-te</span> 286,00&nbsp;€ para os 12 dias que faltam até 30&nbsp;de&nbsp;novembro.</p>
+          </div>
+        </li>
+
+        <li class="tile tile--pt">
+          <div class="tile__body">
+            <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4.5 3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2-6-2zM9 4.5v13M15 6.5v13"/></svg></span>
+            <h3 class="tile__title">Feito para Portugal.</h3>
+          </div>
+          <ul class="list">
+            <li><span class="list__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5S9.7 5.9 12 3.5z"/></svg></span><span class="list__text">Português de Portugal e inglês.</span></li>
+            <li><span class="list__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></span><span class="list__text">O teu mês começa no dia 1, no dia do ordenado ou no último dia útil.</span></li>
+            <li><span class="list__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4.5 4.5V21H7zM14 3v4.5h4.5"/></svg></span><span class="list__text">IVA do Continente, dos Açores e da Madeira.</span></li>
+            <li><span class="list__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h3"/></svg></span><span class="list__text">MB WAY, Multibanco, cartão, numerário e transferência.</span></li>
+            <li><span class="list__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 10a6 6 0 0 1 12 0c0 5.5 2 7 2 7H4s2-1.5 2-7zM10 20a2 2 0 0 0 4 0"/></svg></span><span class="list__text">Um resumo da semana, ao domingo.</span></li>
+          </ul>
+        </li>
+
+      </ul>
+      <p class="caption">Exemplo com o mês de demonstração da app.</p>
+    </div>
+  </section>
+
+  <section class="band film-band" id="filme" aria-labelledby="film-title">
+    <div class="film-band__glow" aria-hidden="true"></div>
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">O filme</p>
+        <h2 class="h2" id="film-title">Saldray em 51 segundos.</h2>
+        <p class="section-head__text">Um mês inteiro, um número por dia. Liga o som.</p>
+      </header>
+      <div class="film">
+        <video class="film__video" controls preload="none" playsinline width="1280" height="720" poster="/video/filme-pt.webp" aria-label="Filme de apresentação do Saldray, 51 segundos, com música">
+          <source src="/video/filme-pt.mp4" type="video/mp4">
+          <a href="/video/filme-pt.mp4">Abrir o filme</a>
+        </video>
+      </div>
+      <p class="caption">Valores de exemplo.</p>
+    </div>
+  </section>
+
+  <section class="band" id="privacidade" aria-labelledby="privacy-title">
+    <div class="container">
+      <header class="section-head">
+        <svg class="lock" viewBox="0 0 64 64" aria-hidden="true"><path class="lock__shackle" d="M21 29V20a11 11 0 0 1 22 0v9"/><rect class="lock__body" x="13" y="28" width="38" height="28" rx="9"/><path class="lock__tick" d="M25 42l5 5 10-10"/></svg>
+        <p class="eyebrow">Privacidade</p>
+        <h2 class="h2" id="privacy-title">Os teus dados ficam no teu iPhone e no teu iCloud.</h2>
+        <p class="section-head__text">Saldray funciona sem conta, sem ligação ao banco e sem anúncios. Os teus registos ficam no iPhone e, com o iCloud ligado, na tua conta iCloud, a que nós não temos acesso. O NIF fica só no iPhone, e o assistente na nuvem só recebe dados com a tua autorização.</p>
+      </header>
+      <ul class="points">
+        <li class="point">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/><path d="M3.5 3.5l17 17"/></svg>
+          <h3>Sem conta</h3>
+          <p>Não te pedimos email nem <span class="nowrap">palavra-passe</span>.</p>
+        </li>
+        <li class="point">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20.5h18"/></svg>
+          <h3>Sem ligação ao banco</h3>
+          <p>Não precisas de dar acesso às tuas contas.</p>
+        </li>
+        <li class="point">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></svg>
+          <h3>Sem anúncios</h3>
+          <p>Não há publicidade nem venda de dados.</p>
+        </li>
+        <li class="point">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V6.5A2.5 2.5 0 0 1 6.5 4H8M16 4h1.5A2.5 2.5 0 0 1 20 6.5V8M20 16v1.5a2.5 2.5 0 0 1-2.5 2.5H16M8 20H6.5A2.5 2.5 0 0 1 4 17.5V16"/><path d="M9 9.5v1M15 9.5v1M12 9.5v3.5h-1M9.5 15.5a3.5 3.5 0 0 0 5 0"/></svg>
+          <h3>Bloqueio com Face&nbsp;ID</h3>
+          <p>E os valores ficam escondidos no seletor de apps.</p>
+        </li>
+      </ul>
+      <p class="site-note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l7.5 3v5.5c0 4.5-3.2 7.8-7.5 9-4.3-1.2-7.5-4.5-7.5-9V6.5z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg><span>E este site? Não usa JavaScript nem cookies.</span></p>
+      <p class="more"><a href="/privacidade">Lê a política de privacidade<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="band band--grouped cta" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta__mark" aria-hidden="true">
+        <svg class="cta__ring" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56"/></svg>
+        <img class="cta__icon" src="/favicon.svg" alt="" width="80" height="80">
+      </div>
+      <h2 class="h2" id="cta-title">Em breve na App&nbsp;Store.</h2>
+      <div class="plans card">
+        <p class="plans__free">2 semanas grátis</p>
+        <ul class="plans__list">
+          <li class="plan"><span class="plan__name">Mensal</span><span class="plan__price">3,99&nbsp;€</span><span class="plan__per">por mês</span></li>
+          <li class="plan plan--year"><span class="plan__name">Anual</span><span class="plan__price">29,99&nbsp;€</span><span class="plan__per">por ano</span></li>
+        </ul>
+        <p class="plans__note">Novos subscritores têm 2 semanas grátis, depois 3,99&nbsp;€/mês ou 29,99&nbsp;€/ano. Geres ou cancelas a subscrição nas definições da tua conta Apple.</p>
+      </div>
+      <p class="cta__text"><span>Estamos a preparar a primeira versão.</span> <span>Tens uma pergunta ou uma ideia? <span class="nowrap">Escreve-nos.</span></span></p>
+      <a class="button" href="mailto:hello@example.com"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>hello@example.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <p class="site-footer__brand"><img src="/favicon.svg" alt="" width="20" height="20">Saldray. Feito em Portugal.</p>
+      <nav aria-label="Rodapé">
+        <ul>
+          <li><a href="/privacidade">Privacidade</a></li>
+          <li><a href="/suporte">Suporte</a></li>
+          <li><a href="/en/" lang="en" hreflang="en">English</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="site-footer__legal">
+      <p>© 2026 Ivan Shvets</p>
+      <p>Apple, Apple Pay, Face ID, iCloud, iPhone e Siri são marcas comerciais da Apple Inc., registadas nos EUA e noutros países e regiões. App Store é uma marca de serviço da Apple Inc.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

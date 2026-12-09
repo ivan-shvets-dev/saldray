@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suporte · {{name}}</title>
+<meta name="description" content="Ajuda com {{g:a|o}} {{name}}: contacto, onde ficam os teus dados, como os apagar e como gerir a subscrição.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="{{page.url}}">
+<link rel="alternate" hreflang="pt-PT" href="{{page.pt_url}}">
+<link rel="alternate" hreflang="en" href="{{page.en_url}}">
+<link rel="alternate" hreflang="x-default" href="{{page.pt_url}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{name}}">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="{{page.url}}">
+<meta property="og:title" content="Suporte · {{name}}">
+<meta property="og:description" content="Ajuda com {{g:a|o}} {{name}}: contacto, onde ficam os teus dados, como os apagar e como gerir a subscrição.">
+<meta property="og:image" content="{{base_url}}/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="O símbolo {{g:da|do}} {{name}} e o ecrã Início («Olá, Anna»), com o mês de demonstração da app: restam 286,00 € até 30 de novembro, 23,83 € por dia e, ao ritmo atual, cerca de 60 € de folga no fim do mês.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="grouped-end">
+
+{{> header}}
+
+<main>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>Suporte</h1>
+      <p class="page-head__lead">Precisas de ajuda com {{g:a|o}} {{name}}? <span class="nowrap">Escreve-nos.</span> Respondemos em português ou em inglês.</p>
+    </div>
+  </header>
+
+  <div class="band band--grouped support">
+    <div class="container">
+
+      <section class="card contact" aria-labelledby="contact-title">
+        <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span>
+        <h2 id="contact-title">Contacto</h2>
+        <a class="button" href="mailto:{{email}}?subject={{name}}%3A%20suporte">{{email}}</a>
+        <p class="contact__note">Se algo não estiver a funcionar, diz-nos o modelo do iPhone, a versão do iOS e o que aconteceu. Não envies o teu NIF nem dados bancários.</p>
+      </section>
+
+      <section aria-labelledby="faq-title">
+        <h2 class="faq-title" id="faq-title">Perguntas frequentes</h2>
+        <div class="faq">
+
+          <details open>
+            <summary><h3>Onde ficam os meus dados?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>No teu iPhone e, com o iCloud ligado, na tua conta iCloud. {{name}} guarda os movimentos, os orçamentos, as poupanças e os objetivos no iPhone e numa cópia na tua conta iCloud, a que nós não temos acesso. O iCloud vem ligado por defeito: para o desligares, abre as Definições {{g:da|do}} {{name}} (o botão do perfil, em cima à direita), toca em Os teus dados e desliga Guardar no iCloud.</p>
+              <p>O teu nome e o teu NIF ficam só no iPhone e não vão para o iCloud.</p>
+              <p>O assistente na nuvem só recebe dados depois de o autorizares. Nesse caso, a tua pergunta, um resumo do mês e, quando é preciso, alguns movimentos vão para o nosso servidor, na Irlanda, que retira primeiro identificadores como o NIF e o IBAN, e daí para a Anthropic, que fornece o modelo de IA. O nosso servidor não guarda as conversas. Podes retirar a autorização nas Definições, em Privacidade › Assistente de IA.</p>
+              <p>Não tens de criar conta e a app não se liga ao teu banco.</p>
+              <p><a href="/privacidade">Mais pormenores na política de privacidade.</a></p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Como apago os meus dados?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>Para apagar um movimento, abre Movimentos, desliza-o para a esquerda (ou mantém-no premido), toca em Apagar e confirma.</p>
+              <p>Para apagar o NIF, abre as Definições {{g:da|do}} {{name}} (o botão do perfil, em cima à direita) e, em Faturas e recibos, toca em Esquecer o NIF.</p>
+              <p>Para apagar tudo, abre as Definições, toca em Os teus dados e depois em Apagar todos os dados. Apaga do iPhone e da cópia no iCloud tudo o que registaste, o teu nome, o NIF e as conversas com o assistente e, se usaste o assistente na nuvem, apaga também a tua conta no nosso servidor. Não dá para desfazer, por isso, se quiseres guardar uma cópia, usa primeiro Exportar dados. Sem subscrição ativa, encontras os dois no ecrã da subscrição, em Os teus dados.</p>
+              <p>Para apagar só a conta do assistente na nuvem, abre as Definições e, em Privacidade, toca em Eliminar conta. Os teus registos ficam no iPhone e no iCloud.</p>
+              <p>Apagar os dados ou a conta não cancela a subscrição (vê Compras e subscrições, mais abaixo).</p>
+              <p>Se apagares só a app, a cópia no iCloud fica (volta quando instalares a app de novo) e o iOS pode guardar o NIF no porta-chaves. Para não deixares nada, usa antes Apagar todos os dados.</p>
+              <p>Se criaste a automatização do Apple Pay, apaga-a também na app Atalhos.</p>
+            </div>
+          </details>
+
+          <details id="apple-pay">
+            <summary><h3>Como ligo o Apple Pay {{g:à|ao}} {{name}}?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>{{g:Na|No}} {{name}}, abre as Definições (o botão do perfil, em cima à direita), toca em Apple Pay automático e segue o passo a passo. É uma automatização da app Atalhos que só tens de criar uma vez.</p>
+              <p>Depois, cada pagamento com Apple Pay numa loja aparece em Movimentos, por confirmar. As compras online e dentro de apps não contam, e o que chega depende do cartão e do banco.</p>
+              <p>Vê o passo a passo em vídeo (1 min 43 s, com legendas):</p>
+              <video class="faq__video" controls preload="none" playsinline width="540" height="960" poster="/video/apple-pay-saldray.webp" aria-label="Vídeo: como ligar o Apple Pay {{g:à|ao}} {{name}} com a app Atalhos">
+                <source src="/video/apple-pay-saldray.mp4" type="video/mp4">
+                <track kind="captions" src="/video/apple-pay-saldray.pt.vtt" srclang="pt" label="Português" default>
+                <a href="/video/apple-pay-saldray.mp4">Abrir o vídeo</a>
+              </video>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Compras e subscrições</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>{{name}} precisa de uma subscrição, mensal ou anual: em Portugal, 3,99&nbsp;€ por mês ou 29,99&nbsp;€ por ano. Quem subscreve pela primeira vez tem 2 semanas grátis.</p>
+              <p>A Apple cobra e gere a subscrição, na tua conta Apple. Nós nunca vemos os dados do teu cartão.</p>
+              <p>Para veres ou cancelares a subscrição, abre as Definições {{g:da|do}} {{name}}, toca em Plano e depois em Gerir subscrição. Também podes abrir a app Definições do iPhone, tocar no teu nome e depois em Subscrições.</p>
+              <p>Para pedir um reembolso, usa <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Em que dispositivos funciona?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>Só no iPhone, com iOS&nbsp;27 ou mais recente.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Encontrei um erro ou tenho uma ideia.</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>Escreve-nos para <a href="mailto:{{email}}?subject={{name}}%3A%20suporte">{{email}}</a>. Lemos tudo.</p>
+            </div>
+          </details>
+
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</main>
+
+{{> footer}}
+
+</body>
+</html>

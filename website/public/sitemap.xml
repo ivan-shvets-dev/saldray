@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://saldray.demiocraft.pt/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/"/>
+  </url>
+  <url>
+    <loc>https://saldray.demiocraft.pt/en/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/"/>
+  </url>
+  <url>
+    <loc>https://saldray.demiocraft.pt/privacidade</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/privacidade"/>
+  </url>
+  <url>
+    <loc>https://saldray.demiocraft.pt/privacy</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/privacidade"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/privacidade"/>
+  </url>
+  <url>
+    <loc>https://saldray.demiocraft.pt/suporte</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/suporte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/suporte"/>
+  </url>
+  <url>
+    <loc>https://saldray.demiocraft.pt/support</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://saldray.demiocraft.pt/suporte"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saldray.demiocraft.pt/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saldray.demiocraft.pt/suporte"/>
+  </url>
+</urlset>

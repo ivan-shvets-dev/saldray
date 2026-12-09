@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · {{name}}</title>
+<meta name="description" content="Help with {{name}}: contact, where your data is kept, how to delete it and how to manage your subscription.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="{{page.url}}">
+<link rel="alternate" hreflang="pt-PT" href="{{page.pt_url}}">
+<link rel="alternate" hreflang="en" href="{{page.en_url}}">
+<link rel="alternate" hreflang="x-default" href="{{page.pt_url}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{name}}">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="pt_PT">
+<meta property="og:url" content="{{page.url}}">
+<meta property="og:title" content="Support · {{name}}">
+<meta property="og:description" content="Help with {{name}}: contact, where your data is kept, how to delete it and how to manage your subscription.">
+<meta property="og:image" content="{{base_url}}/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The {{name}} symbol and the Home screen (“Hi, Anna”), with the app’s sample month: €286.00 left to spend until 30 November, €23.83 a day and, at the current pace, about €60 to spare at the end of the month.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="grouped-end">
+
+{{> header}}
+
+<main>
+
+  <header class="page-head">
+    <div class="container">
+      <h1>Support</h1>
+      <p class="page-head__lead">Need help with {{name}}? Write to us. We answer in English or Portuguese.</p>
+    </div>
+  </header>
+
+  <div class="band band--grouped support">
+    <div class="container">
+
+      <section class="card contact" aria-labelledby="contact-title">
+        <span class="tile__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span>
+        <h2 id="contact-title">Contact</h2>
+        <a class="button" href="mailto:{{email}}?subject={{name}}%3A%20support">{{email}}</a>
+        <p class="contact__note">If something isn’t working, tell us your iPhone model, your iOS version and what happened. Please don’t send your NIF (Portuguese tax number) or bank details.</p>
+      </section>
+
+      <section aria-labelledby="faq-title">
+        <h2 class="faq-title" id="faq-title">Frequently asked questions</h2>
+        <div class="faq">
+
+          <details open>
+            <summary><h3>Where is my data kept?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>On your iPhone and, with iCloud on, in your iCloud account. {{name}} keeps your transactions, budgets, savings and goals on the iPhone and in a copy in your iCloud account, which we have no access to. iCloud is on by default: to turn it off, open Settings in {{name}} (the person icon at the top right), tap Your data and turn off “Save to iCloud”.</p>
+              <p>Your name and your NIF stay on the iPhone only and don’t go to iCloud.</p>
+              <p>The cloud assistant only receives data after you give your permission. Then your question, a summary of your month and, when needed, a few transactions go to our server, in Ireland, which first removes identifiers such as your NIF and IBAN, and from there to Anthropic, which provides the AI model. Our server doesn’t keep the conversations. You can withdraw your permission in Settings, under Privacy › AI assistant.</p>
+              <p>You don’t need to create an account, and the app doesn’t connect to your bank.</p>
+              <p><a href="/privacy">More in the privacy policy.</a></p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>How do I delete my data?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>To delete a transaction, open Transactions, swipe left on it (or touch and hold it), tap Delete and confirm.</p>
+              <p>To remove your NIF, open Settings in {{name}} (the person icon at the top right) and, under Invoices and receipts, tap “Forget the NIF”.</p>
+              <p>To delete everything, open Settings, tap Your data, then “Delete all data”. It deletes everything you’ve recorded, your name, your NIF and your conversations with the assistant from your iPhone and from the iCloud copy and, if you used the cloud assistant, it also deletes your account on our server. It can’t be undone, so if you want to keep a copy, use “Export data” first. Without an active subscription, you’ll find both on the subscription screen, under Your data.</p>
+              <p>To delete only your cloud assistant account, open Settings and, under Privacy, tap “Delete account”. Your records stay on your iPhone and in iCloud.</p>
+              <p>Deleting your data or your account doesn’t cancel your subscription (see Purchases and subscriptions, below).</p>
+              <p>If you only delete the app, the iCloud copy stays (it comes back when you install the app again) and iOS may keep your NIF in the keychain. To leave nothing behind, use “Delete all data” instead.</p>
+              <p>If you set up the Apple Pay automation, delete it in the Shortcuts app too.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>How do I connect Apple Pay to {{name}}?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>In {{name}}, open Settings (the person icon at the top right), tap Automatic Apple Pay and follow the steps. It’s an automation in the Shortcuts app that you only set up once.</p>
+              <p>After that, every Apple Pay payment in a shop appears in Transactions under “To confirm”. Online and in-app purchases don’t count, and what comes through depends on your card and bank.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Purchases and subscriptions</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>{{name}} needs a subscription, monthly or yearly: in Portugal, €3.99 a month or €29.99 a year. First-time subscribers get 2 weeks free.</p>
+              <p>Apple charges and manages the subscription through your Apple Account. We never see your card details.</p>
+              <p>To see or cancel your subscription, open Settings in {{name}}, tap Plan, then “Manage subscription”. You can also open the Settings app on your iPhone, tap your name, then Subscriptions.</p>
+              <p>To ask for a refund, use <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Which devices does it work on?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>iPhone only, with iOS&nbsp;27 or later.</p>
+            </div>
+          </details>
+
+          <details>
+            <summary><h3>Found a bug or have an idea?</h3><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+            <div class="faq__answer">
+              <p>Write to us at <a href="mailto:{{email}}?subject={{name}}%3A%20support">{{email}}</a>. We read everything.</p>
+            </div>
+          </details>
+
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</main>
+
+{{> footer}}
+
+</body>
+</html>

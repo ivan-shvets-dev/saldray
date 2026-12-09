@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Página não encontrada · Page not found · {{name}}</title>
+<meta name="description" content="Esta página não existe. This page doesn’t exist.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+{{> header}}
+
+<main class="not-found">
+  <div class="container">
+    <img class="not-found__icon" src="/favicon.svg" alt="" width="72" height="72">
+    <h1>Esta página não existe.</h1>
+    <p class="more"><a href="/">Ir para a página inicial {{g:da|do}} {{name}}<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></p>
+    <section class="not-found__en" lang="en" aria-labelledby="not-found-en">
+      <h2 id="not-found-en">This page doesn’t exist.</h2>
+      <p class="more"><a href="/en/" hreflang="en">Go to the {{name}} home page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></p>
+    </section>
+  </div>
+</main>
+
+{{> footer}}
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{page.lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{legal.doc_title}}</title>
+<meta name="description" content="{{legal.description}}">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="{{page.url}}">
+<link rel="alternate" hreflang="pt-PT" href="{{page.pt_url}}">
+<link rel="alternate" hreflang="en" href="{{page.en_url}}">
+<link rel="alternate" hreflang="x-default" href="{{page.pt_url}}">
+{{> legal-meta}}
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+{{> header}}
+
+<main>
+<article class="legal">
+<h1>{{legal.title}}</h1>
+{{legal.notice}}
+{{legal.toc}}
+{{legal.content}}
+</article>
+</main>
+
+{{> footer}}
+
+</body>
+</html>
